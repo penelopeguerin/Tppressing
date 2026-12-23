@@ -10,7 +10,11 @@ import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.time.LocalDateTime;
-
+/**
+ * Gère le pressing : les clients, les dépôts et les tarifs.
+ * Permet d'ajouter et de rechercher des clients,
+ * d'enregistrer les dépôts et les retraits.
+ */
 public class Etablissement {
 
     private String nom;
