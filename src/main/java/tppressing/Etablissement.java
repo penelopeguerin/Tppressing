@@ -126,7 +126,7 @@ public class Etablissement {
         String ligne = br.readLine();
         nbreClients = 0;
         while (ligne != null) {
-            String[] infos = ligne.split(" ");
+            String[] infos = ligne.split("[ :]+");
             Client cl = null;
             if (infos.length == 3) {
                 cl = new Client(infos[0], infos[1], infos[2]);
