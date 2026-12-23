@@ -6,6 +6,9 @@ package tppressing;
  * Gestion d'un pressing 
  * 19 novembre 2026
  */
+/**
+ * Représente une prestation proposée par le pressing.
+ */
 public class Prestation {
     private char categorie ;
     
