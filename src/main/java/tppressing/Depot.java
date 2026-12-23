@@ -9,7 +9,10 @@ package tppressing;
 
 import java.time.LocalDateTime;
 
-
+/**
+ * Représente un dépôt fait par un client au pressing,
+ * depuis son enregistrement jusqu'à son retrait.
+ */
 public class Depot {
     private int num; 
     private Client client;
