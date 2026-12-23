@@ -14,3 +14,6 @@ Programmer en Java la gestion d'un pressing.
 
 ## Technologies utilisées
 Java, NetBeans, Git, GitHub
+
+## Auteurs
+Pénélope Guérin et Roman Descours
